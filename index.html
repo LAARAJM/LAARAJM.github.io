@@ -197,7 +197,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 <p class="motiv">Ce qui me motive : comprendre comment un système fonctionne, pour trouver ses failles et mieux le protéger.</p>
 <ol class="goals">
 <li class="done"><span class="m" aria-hidden="true"></span><span><b>Des bases solides en développement</b>BTS SIO et 3 stages en entreprise</span></li>
-<li class="done"><span class="m" aria-hidden="true"></span><span><b>Le réseau et mes premiers projets sécurité</b>FunkyTown, connexion sécurisée avec Azure AD</span></li>
+<li class="done"><span class="m" aria-hidden="true"></span><span><b>Le réseau et mes premiers projets sécurité</b>FunkyTown, SI sécurisé d'une PME (AD, GPO), Azure AD</span></li>
 <li class="now"><span class="m" aria-hidden="true"></span><span><b>Janvier 2027 : un stage de 12 semaines en sécurité d'infrastructure</b>Sécuriser les réseaux, les pare-feux et les serveurs</span></li>
 <li><span class="m" aria-hidden="true"></span><span><b>Ensuite : ingénieur en sécurité d'infrastructure</b>Puis, à terme, architecte sécurité</span></li>
 </ol>
@@ -206,8 +206,38 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 </div></section>
 
 <section id="projets" class="part"><div class="wrap">
-<div class="sh"><h2><span class="num">01</span>Projets</h2><p>Des projets réalisés au CESI et en BTS : le réseau d'abord, puis les systèmes embarqués et le développement.</p></div>
+<div class="sh"><h2><span class="num">01</span>Projets</h2><p>Des projets réalisés au CESI et en BTS : le réseau et la sécurité d'abord, puis l'algorithmique, les systèmes embarqués et le développement.</p></div>
 <div class="grid">
+<article class="t c2 r2 sec" id="gr" data-k="ad gpo powershell reseau">
+<span class="lab">Projet CESI · Bloc Réseaux, SI et sécurité · Équipe de 3</span>
+<h3>GreenReso : concevoir et sécuriser le SI d'une PME</h3>
+<p>Une PME de 40 salariés sur 3 sites, sans plan informatique et déjà victime d'une fuite de données. Nous avons conçu son infrastructure cible, monté une maquette et rédigé un guide de sensibilisation.</p>
+<div class="sites">
+<div><b>Annuaire</b><span>Active Directory, DNS, DHCP, délégation aux RH</span></div>
+<div><b>Réseau</b><span>Un VLAN par service, VPN IPsec entre les 3 sites</span></div>
+<div><b>Droits</b><span>Modèle AGDLP, droits NTFS, partages SMB</span></div>
+<div><b>Durcissement</b><span>GPO, mots de passe ANSSI, clés USB bloquées</span></div>
+</div>
+<ul class="chips"><li>Windows Server 2022</li><li>Active Directory</li><li class="am">GPO</li><li class="am">PowerShell</li><li>VLAN</li><li>VPN IPsec</li></ul>
+<div class="more" id="grmore">
+<div><span class="lab">Mes scripts PowerShell</span>
+<ul>
+<li>Création d'un compte salarié par les RH : identifiant sans accents, unité d'organisation et groupe du service, mot de passe à changer à la première connexion.</li>
+<li>Si une étape échoue, le compte à moitié créé est supprimé : aucun compte « fantôme ».</li>
+<li>Arborescence des partages avec ses droits NTFS : chacun ne voit que les dossiers qu'il peut ouvrir.</li>
+</ul></div>
+<div><span class="lab" style="color:var(--amber)">La sécurité</span>
+<ul>
+<li>Un VLAN par service pour limiter la propagation d'une attaque.</li>
+<li>Wi-Fi invités isolé, aucun service exposé sur Internet.</li>
+<li>Verrouillage de session et stockage amovible bloqués par GPO.</li>
+<li>Sauvegardes 3-2-1 automatiques et guide de sensibilisation pour les salariés.</li>
+</ul>
+<p style="margin-top:10px">Maquette sur VMware : contrôleur de domaine Windows Server 2022, poste Windows 11 et serveur de sauvegarde Ubuntu.</p></div>
+</div>
+<button class="b tog" type="button" aria-expanded="false" aria-controls="grmore" data-o="Fermer le détail" data-c="Voir le détail">Voir le détail</button>
+<a class="lk" href="https://github.com/LAARAJM/Projet-SI-Securite-GreenReso-CESI" target="_blank" rel="noopener">Voir le code et les livrables</a>
+</article>
 <article class="t c2 r2 sec" id="ft" data-k="reseau ipv6 ssh">
 <span class="lab">Projet CESI · Module Réseaux et Systèmes</span>
 <h3>FunkyTown : relier 4 sites d'entreprise autour d'un datacenter</h3>
@@ -259,6 +289,30 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 <p style="margin-top:10px">Code organisé en MVC (contrôleurs, modèles, services) et testé avec PHPUnit.</p></div>
 </div>
 <button class="b tog" type="button" aria-expanded="false" aria-controls="jmmore" data-o="Fermer le détail" data-c="Voir le détail">Voir le détail</button>
+</article>
+<article class="t c2" id="vrp" data-k="python algo">
+<span class="lab">Projet CESI · Bloc Advanced Algorithms · Équipe de 3</span>
+<h3>Optimiser des tournées de livraison avec une recherche tabou</h3>
+<p>Le problème : livrer tous les clients avec un nombre fixe de camions de capacité limitée, en roulant le moins possible (CVRP). Chacun de nous a développé une méthode ; la mienne est la recherche tabou.</p>
+<div class="nums"><div><b>1,81 %</b><span>d'écart médian avec la meilleure solution connue</span></div><div><b>100/100</b><span>exécutions valides</span></div></div>
+<ul class="chips"><li>Python</li><li>Métaheuristiques</li><li>Programmation linéaire</li><li>NP-complétude</li></ul>
+<div class="more" id="vrpmore">
+<div><span class="lab">La démarche</span>
+<ul>
+<li>Modélisation en programme linéaire en nombres entiers.</li>
+<li>Preuve que le problème est NP-difficile, à partir du voyageur de commerce.</li>
+<li>Trois métaheuristiques comparées dans les mêmes conditions : algorithme génétique, recherche tabou, recuit simulé.</li>
+</ul></div>
+<div><span class="lab">Ma recherche tabou</span>
+<ul>
+<li>Mouvements évalués en temps constant sur les 20 plus proches voisins.</li>
+<li>Liste tabou sur les arcs, critère d'aspiration et relances.</li>
+<li>Camions surchargés tolérés pendant la recherche, avec une pénalité qui s'adapte.</li>
+<li>Testée sur 20 instances de référence de 100 à 189 clients : toutes sous l'objectif de 7 %.</li>
+</ul></div>
+</div>
+<button class="b tog" type="button" aria-expanded="false" aria-controls="vrpmore" data-o="Fermer le détail" data-c="Voir le détail">Voir le détail</button>
+<a class="lk" href="https://github.com/LAARAJM/Projet-VRP-Tabu-Search-CESI" target="_blank" rel="noopener">Voir le code</a>
 </article>
 <article class="t c2" id="gl" data-k="poo">
 <span class="lab">Projet CESI · Module Programmation orientée objet</span>
@@ -453,6 +507,8 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 <li data-k="ipv6">Tunnel IPv6 sur IPv4, SLAAC</li>
 <li data-k="ssh">SSH, sécurité des ports, WPA2</li>
 <li data-k="websec">Requêtes préparées, hachage des mots de passe</li>
+<li data-k="ad">Active Directory, AGDLP, droits NTFS</li>
+<li data-k="gpo">GPO : verrouillage, mots de passe, clés USB</li>
 <li>TCP/IP, DNS, DHCP, Wireshark, Cisco Packet Tracer</li>
 <li>Windows Server 2022, Linux</li>
 <li>Certifications ANSSI et Cisco, cours Linux (OpenClassrooms)</li>
@@ -549,6 +605,51 @@ mail.onclick=function(){var a=mail.getAttribute("data-mail");function done(m){to
 var links=document.querySelectorAll("nav a"),secs=["projets","experiences","formation","competences","contact"].map(function(id){return document.getElementById(id)});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});secs.forEach(function(s){io.observe(s)})}
 var EN={
+"Projet CESI · Bloc Réseaux, SI et sécurité · Équipe de 3":"CESI project · Networks, IS and Security block · Team of 3",
+"GreenReso : concevoir et sécuriser le SI d'une PME":"GreenReso: designing and securing an SME's information system",
+"Une PME de 40 salariés sur 3 sites, sans plan informatique et déjà victime d'une fuite de données. Nous avons conçu son infrastructure cible, monté une maquette et rédigé un guide de sensibilisation.":"A 40-employee SME on 3 sites, with no IT plan and a past data leak. We designed its target infrastructure, built a lab mock-up and wrote a security awareness guide.",
+"Annuaire":"Directory",
+"Active Directory, DNS, DHCP, délégation aux RH":"Active Directory, DNS, DHCP, delegation to HR",
+"Réseau":"Network",
+"Un VLAN par service, VPN IPsec entre les 3 sites":"One VLAN per department, IPsec VPN between the 3 sites",
+"Droits":"Permissions",
+"Modèle AGDLP, droits NTFS, partages SMB":"AGDLP model, NTFS permissions, SMB shares",
+"Durcissement":"Hardening",
+"GPO, mots de passe ANSSI, clés USB bloquées":"GPOs, ANSSI password policy, USB storage blocked",
+"Mes scripts PowerShell":"My PowerShell scripts",
+"Création d'un compte salarié par les RH : identifiant sans accents, unité d'organisation et groupe du service, mot de passe à changer à la première connexion.":"HR creates an employee account: login without accents, department OU and group, password to change at first logon.",
+"Si une étape échoue, le compte à moitié créé est supprimé : aucun compte « fantôme ».":"If a step fails, the half-created account is removed: no ghost accounts.",
+"Arborescence des partages avec ses droits NTFS : chacun ne voit que les dossiers qu'il peut ouvrir.":"Shared folder tree with NTFS permissions: everyone only sees the folders they can open.",
+"La sécurité":"Security",
+"Un VLAN par service pour limiter la propagation d'une attaque.":"One VLAN per department to limit how far an attack can spread.",
+"Wi-Fi invités isolé, aucun service exposé sur Internet.":"Isolated guest Wi-Fi, no service exposed to the Internet.",
+"Verrouillage de session et stockage amovible bloqués par GPO.":"Screen lock and removable storage blocked by GPO.",
+"Sauvegardes 3-2-1 automatiques et guide de sensibilisation pour les salariés.":"Automatic 3-2-1 backups and an awareness guide for staff.",
+"Maquette sur VMware : contrôleur de domaine Windows Server 2022, poste Windows 11 et serveur de sauvegarde Ubuntu.":"VMware lab: Windows Server 2022 domain controller, Windows 11 client and Ubuntu backup server.",
+"Voir le code et les livrables":"View the code and deliverables",
+"Voir le code":"View the code",
+"Projet CESI · Bloc Advanced Algorithms · Équipe de 3":"CESI project · Advanced Algorithms block · Team of 3",
+"Optimiser des tournées de livraison avec une recherche tabou":"Optimising delivery routes with tabu search",
+"Le problème : livrer tous les clients avec un nombre fixe de camions de capacité limitée, en roulant le moins possible (CVRP). Chacun de nous a développé une méthode ; la mienne est la recherche tabou.":"The problem: serve every customer with a fixed number of capacity-limited trucks while driving as little as possible (CVRP). Each of us built one method; mine is tabu search.",
+"1,81 %":"1.81%",
+"d'écart médian avec la meilleure solution connue":"median gap to the best known solution",
+"exécutions valides":"valid runs",
+"Métaheuristiques":"Metaheuristics",
+"Programmation linéaire":"Linear programming",
+"NP-complétude":"NP-completeness",
+"La démarche":"The approach",
+"Modélisation en programme linéaire en nombres entiers.":"Modelled as an integer linear program.",
+"Preuve que le problème est NP-difficile, à partir du voyageur de commerce.":"Proved NP-hard by reduction from the travelling salesman problem.",
+"Trois métaheuristiques comparées dans les mêmes conditions : algorithme génétique, recherche tabou, recuit simulé.":"Three metaheuristics compared under the same conditions: genetic algorithm, tabu search, simulated annealing.",
+"Ma recherche tabou":"My tabu search",
+"Mouvements évalués en temps constant sur les 20 plus proches voisins.":"Moves evaluated in constant time over the 20 nearest neighbours.",
+"Liste tabou sur les arcs, critère d'aspiration et relances.":"Arc-based tabu list, aspiration criterion and restarts.",
+"Camions surchargés tolérés pendant la recherche, avec une pénalité qui s'adapte.":"Overloaded trucks allowed during the search, with an adaptive penalty.",
+"Testée sur 20 instances de référence de 100 à 189 clients : toutes sous l'objectif de 7 %.":"Tested on 20 benchmark instances of 100 to 189 customers: all under the 7% target.",
+"FunkyTown, SI sécurisé d'une PME (AD, GPO), Azure AD":"FunkyTown, a secured SME information system (AD, GPO), Azure AD",
+"Active Directory, AGDLP, droits NTFS":"Active Directory, AGDLP, NTFS permissions",
+"GPO : verrouillage, mots de passe, clés USB":"GPOs: screen lock, passwords, USB storage",
+"Des projets réalisés au CESI et en BTS : le réseau et la sécurité d'abord, puis l'algorithmique, les systèmes embarqués et le développement.":"Projects completed at CESI and during my BTS: networking and security first, then algorithms, embedded systems and software development.",
 "Python et PowerShell pour automatiser.":"Python and PowerShell for automation.",
 "Aussi : Java, C#, C++, PHP, JavaScript, VB, VBA":"Also: Java, C#, C++, PHP, JavaScript, VB, VBA",
 "Expériences":"Experience",
@@ -605,7 +706,7 @@ var EN={
 "Développement avec WinDev Mobile, tests et améliorations en équipe.":"Development with WinDev Mobile, testing and improvements with the team.",
 "Réparer plutôt que jeter":"Repair rather than throw away",
 "Remise en état de matériel informatique et recyclage des composants.":"Refurbishing computer hardware and recycling components.",
-"Des projets réalisés au CESI et en BTS : le réseau d'abord, puis les systèmes embarqués et le développement.":"Projects completed at CESI and during my BTS: networking first, then embedded systems and software development.",
+"Des projets réalisés au CESI et en BTS : le réseau et la sécurité d'abord, puis l'algorithmique, les systèmes embarqués et le développement.":"Projects completed at CESI and during my BTS: networking first, then embedded systems and software development.",
 "Projet CESI · Module Réseaux et Systèmes":"CESI project · Networks and Systems module",
 "FunkyTown : relier 4 sites d'entreprise autour d'un datacenter":"FunkyTown: connecting 4 company sites through a datacenter",
 "Conception et déploiement d'un réseau complet : 4 organisations reliées à un datacenter, avec un accès Internet sécurisé et un tunnel IPv6 vers le cloud.":"Designing and deploying a complete network: 4 organisations connected to a datacenter, with secure Internet access and an IPv6 tunnel to the cloud.",
