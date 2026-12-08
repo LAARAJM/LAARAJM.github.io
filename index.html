@@ -208,6 +208,34 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 <section id="projets" class="part"><div class="wrap">
 <div class="sh"><h2><span class="num">01</span>Projets</h2><p>Des projets réalisés au CESI et en BTS : le réseau et la sécurité d'abord, puis l'algorithmique, les systèmes embarqués et le développement.</p></div>
 <div class="grid">
+<article class="t c2 r2 sec" id="td" data-k="docker python ia">
+<span class="lab">Projet personnel · Homelab · 2026 · En évaluation</span>
+<h3>Trading Desk IA : une salle de marché multi-agents sur mon serveur</h3>
+<p>Une équipe d'agents IA qui analyse chaque jour l'économie, l'actualité et 100 grandes entreprises américaines, puis décide seule sur un compte boursier de démonstration. Un risk manager à règles fixes encadre chaque décision.</p>
+<div class="sites">
+<div><b>Données</b><span>Cours, macro de la Fed (FRED), résultats d'entreprises, dépôts SEC, actualités</span></div>
+<div><b>Agents IA</b><span>Stratège macro, analystes, débat haussier/baissier, gérant, contrôleur</span></div>
+<div><b>Risque</b><span>Taille selon le risque, plafonds par secteur, stops automatiques, arrêts d'urgence</span></div>
+<div><b>Déploiement</b><span>Docker sur un serveur Ubuntu maison, tableau de bord, journal SQLite</span></div>
+</div>
+<ul class="chips"><li>Python</li><li>Docker</li><li>API Gemini</li><li>API Alpaca</li><li class="am">Conteneurs durcis</li><li class="am">Audit réseau</li></ul>
+<div class="more" id="tdmore">
+<div><span class="lab">Comment ça marche</span>
+<ul>
+<li>Un moteur quantitatif classe 100 actions (momentum, force relative, volatilité) avant que l'IA n'intervienne.</li>
+<li>L'IA ne fixe jamais les prix ni les quantités : chaque décision doit citer ses preuves, sinon elle est rejetée.</li>
+<li>Le bot se compare au S&amp;P 500 et à une version sans IA pour mesurer ce que l'IA apporte vraiment.</li>
+</ul></div>
+<div><span class="lab" style="color:var(--amber)">La sécurité</span>
+<ul>
+<li>Conteneurs sans privilèges, en lecture seule, secrets isolés, mode démo forcé dans le code.</li>
+<li>Audit de mon homelab : ports exposés, pare-feu contourné par Docker, filtrage IPv6, DNS.</li>
+<li>Protection contre l'injection de consignes cachées dans les actualités lues par l'IA.</li>
+</ul></div>
+</div>
+<button class="b tog" type="button" aria-expanded="false" aria-controls="tdmore" data-o="Fermer le détail" data-c="Voir le détail">Voir le détail</button>
+<a class="lk" href="https://github.com/LAARAJM/ai-trading-desk" target="_blank" rel="noopener">Voir le code</a>
+</article>
 <article class="t c2 r2 sec" id="gr" data-k="ad gpo powershell reseau">
 <span class="lab">Projet CESI · Bloc Réseaux, SI et sécurité · Équipe de 3</span>
 <h3>GreenReso : concevoir et sécuriser le SI d'une PME</h3>
@@ -511,6 +539,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 <li data-k="gpo">GPO : verrouillage, mots de passe, clés USB</li>
 <li>TCP/IP, DNS, DHCP, Wireshark, Cisco Packet Tracer</li>
 <li>Windows Server 2022, Linux</li>
+<li data-k="docker">Docker, conteneurs durcis, homelab Ubuntu</li>
 <li>Certifications ANSSI et Cisco, cours Linux (OpenClassrooms)</li>
 </ul>
 </div>
@@ -605,6 +634,29 @@ mail.onclick=function(){var a=mail.getAttribute("data-mail");function done(m){to
 var links=document.querySelectorAll("nav a"),secs=["projets","experiences","formation","competences","contact"].map(function(id){return document.getElementById(id)});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});secs.forEach(function(s){io.observe(s)})}
 var EN={
+"Projet personnel · Homelab · 2026 · En évaluation":"Personal project · Homelab · 2026 · Under evaluation",
+"Trading Desk IA : une salle de marché multi-agents sur mon serveur":"AI Trading Desk: a multi-agent trading floor on my home server",
+"Une équipe d'agents IA qui analyse chaque jour l'économie, l'actualité et 100 grandes entreprises américaines, puis décide seule sur un compte boursier de démonstration. Un risk manager à règles fixes encadre chaque décision.":"A team of AI agents that analyses the economy, the news and 100 large US companies every day, then makes its own decisions on a paper trading account. A rule-based risk manager oversees every decision.",
+"Données":"Data",
+"Cours, macro de la Fed (FRED), résultats d'entreprises, dépôts SEC, actualités":"Prices, Fed macro data (FRED), company earnings, SEC filings, news",
+"Agents IA":"AI agents",
+"Stratège macro, analystes, débat haussier/baissier, gérant, contrôleur":"Macro strategist, analysts, bull/bear debate, portfolio manager, reviewer",
+"Risque":"Risk",
+"Taille selon le risque, plafonds par secteur, stops automatiques, arrêts d'urgence":"Risk-based sizing, sector caps, automatic stops, kill switches",
+"Déploiement":"Deployment",
+"Docker sur un serveur Ubuntu maison, tableau de bord, journal SQLite":"Docker on a home Ubuntu server, dashboard, SQLite journal",
+"API Gemini":"Gemini API",
+"API Alpaca":"Alpaca API",
+"Conteneurs durcis":"Hardened containers",
+"Audit réseau":"Network audit",
+"Comment ça marche":"How it works",
+"Un moteur quantitatif classe 100 actions (momentum, force relative, volatilité) avant que l'IA n'intervienne.":"A quantitative engine ranks 100 stocks (momentum, relative strength, volatility) before the AI steps in.",
+"L'IA ne fixe jamais les prix ni les quantités : chaque décision doit citer ses preuves, sinon elle est rejetée.":"The AI never sets prices or quantities: every decision must cite its evidence or it is rejected.",
+"Le bot se compare au S&P 500 et à une version sans IA pour mesurer ce que l'IA apporte vraiment.":"The bot benchmarks itself against the S&P 500 and a no-AI version to measure what the AI really adds.",
+"Conteneurs sans privilèges, en lecture seule, secrets isolés, mode démo forcé dans le code.":"Unprivileged, read-only containers, isolated secrets, paper-only mode enforced in code.",
+"Audit de mon homelab : ports exposés, pare-feu contourné par Docker, filtrage IPv6, DNS.":"Audit of my homelab: exposed ports, Docker bypassing the firewall, IPv6 filtering, DNS.",
+"Protection contre l'injection de consignes cachées dans les actualités lues par l'IA.":"Protection against prompt injection hidden in the news the AI reads.",
+"Docker, conteneurs durcis, homelab Ubuntu":"Docker, hardened containers, Ubuntu homelab",
 "Projet CESI · Bloc Réseaux, SI et sécurité · Équipe de 3":"CESI project · Networks, IS and Security block · Team of 3",
 "GreenReso : concevoir et sécuriser le SI d'une PME":"GreenReso: designing and securing an SME's information system",
 "Une PME de 40 salariés sur 3 sites, sans plan informatique et déjà victime d'une fuite de données. Nous avons conçu son infrastructure cible, monté une maquette et rédigé un guide de sensibilisation.":"A 40-employee SME on 3 sites, with no IT plan and a past data leak. We designed its target infrastructure, built a lab mock-up and wrote a security awareness guide.",
