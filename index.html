@@ -513,7 +513,9 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 </div>
 <div class="t s c4">
 <span class="lab">Certifications</span>
-<div class="school four">
+<div class="school">
+<div><b>Claude Code 101</b><span>Anthropic, Claude Academy (déc. 2026). Développer avec un agent IA de code. <a href="https://academy.claude.com/verify/1638a32d6c55ffdae14ad5dcdfd3e777" target="_blank" rel="noopener">Vérifier le badge</a></span></div>
+<div><b>Claude 101</b><span>Anthropic, Claude Academy (déc. 2026). Bien utiliser un assistant IA. <a href="https://academy.claude.com/verify/b9e8e656802ff84e986a8d7e05b4cb33" target="_blank" rel="noopener">Vérifier le badge</a></span></div>
 <div><b>MOOC SecNumacadémie</b><span>ANSSI. Les bases de la cybersécurité.</span></div>
 <div><b>Cybersecurity Essentials</b><span>Cisco. Menaces, protections et bonnes pratiques.</span></div>
 <div><b>Initiez-vous à Linux</b><span>OpenClassrooms. Les bases de Linux et de la ligne de commande.</span></div>
@@ -634,6 +636,9 @@ mail.onclick=function(){var a=mail.getAttribute("data-mail");function done(m){to
 var links=document.querySelectorAll("nav a"),secs=["projets","experiences","formation","competences","contact"].map(function(id){return document.getElementById(id)});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});secs.forEach(function(s){io.observe(s)})}
 var EN={
+"Anthropic, Claude Academy (déc. 2026). Développer avec un agent IA de code.":"Anthropic, Claude Academy (Dec. 2026). Building software with an AI coding agent.",
+"Anthropic, Claude Academy (déc. 2026). Bien utiliser un assistant IA.":"Anthropic, Claude Academy (Dec. 2026). Using an AI assistant effectively.",
+"Vérifier le badge":"Verify the badge",
 "Projet personnel · Homelab · 2026 · En évaluation":"Personal project · Homelab · 2026 · Under evaluation",
 "Trading Desk IA : une salle de marché multi-agents sur mon serveur":"AI Trading Desk: a multi-agent trading floor on my home server",
 "Une équipe d'agents IA qui analyse chaque jour l'économie, l'actualité et 100 grandes entreprises américaines, puis décide seule sur un compte boursier de démonstration. Un risk manager à règles fixes encadre chaque décision.":"A team of AI agents that analyses the economy, the news and 100 large US companies every day, then makes its own decisions on a paper trading account. A rule-based risk manager oversees every decision.",
