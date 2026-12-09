@@ -368,6 +368,34 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 </div>
 <button class="b tog" type="button" aria-expanded="false" aria-controls="glmore" data-o="Fermer le détail" data-c="Voir le détail">Voir le détail</button>
 </article>
+<article class="t c2" id="kk" data-k="csharp sql ia">
+<span class="lab">Projet d'équipe · 2026</span>
+<h3>Kioku : une mémoire dans le cloud pour les réunions</h3>
+<p>Une application qui enregistre les réunions et ce qui s'affiche à l'écran, puis en fait des souvenirs résumés que l'on peut rechercher. Disponible sur macOS, iPhone, Android et Windows.</p>
+<div class="sites">
+<div><b>Capture</b><span>Micro, son de l'ordinateur et captures d'écran</span></div>
+<div><b>En direct</b><span>Sous-titres et traduction pendant la réunion</span></div>
+<div><b>Cloud</b><span>Transcription, lecture de l'écran et résumés par IA</span></div>
+<div><b>Vie privée</b><span>Enregistrements chiffrés, conservation limitée</span></div>
+</div>
+<ul class="chips"><li>C# / .NET</li><li>Swift</li><li>Rust</li><li>PostgreSQL</li><li>Google Cloud</li><li class="am">Chiffrement</li><li class="am">Revue de code</li></ul>
+<div class="more" id="kkmore">
+<div><span class="lab">Comment on a travaillé</span>
+<ul>
+<li>Des applications natives pour chaque plateforme, qui partagent le même service.</li>
+<li>Des petites étapes : une fonctionnalité, une revue de code, des tests, puis la mise en production.</li>
+<li>Des tests automatiques à chaque changement, et des essais sur de vrais appareils.</li>
+</ul></div>
+<div><span class="lab">Ce que ça m'a appris</span>
+<ul>
+<li>Travailler à plusieurs sur une grande base de code.</li>
+<li>Intégrer l'IA dans un vrai produit, utilisé au quotidien.</li>
+<li>Publier un logiciel : installation, mises à jour et interface soignée en mode clair et sombre.</li>
+</ul></div>
+</div>
+<button class="b tog" type="button" aria-expanded="false" aria-controls="kkmore" data-o="Fermer le détail" data-c="Voir le détail">Voir le détail</button>
+<a class="lk" href="https://kiokuu.com" target="_blank" rel="noopener">Voir le site ↗</a>
+</article>
 <article class="t c4" id="w3" data-k="embarque">
 <span class="lab">Projet CESI · Module Systèmes embarqués</span>
 <h3>3W : une station météo embarquée pour les navires</h3>
@@ -636,6 +664,26 @@ mail.onclick=function(){var a=mail.getAttribute("data-mail");function done(m){to
 var links=document.querySelectorAll("nav a"),secs=["projets","experiences","formation","competences","contact"].map(function(id){return document.getElementById(id)});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});secs.forEach(function(s){io.observe(s)})}
 var EN={
+"Projet d'équipe · 2026":"Team project · 2026",
+"Kioku : une mémoire dans le cloud pour les réunions":"Kioku: a cloud memory for meetings",
+"Une application qui enregistre les réunions et ce qui s'affiche à l'écran, puis en fait des souvenirs résumés que l'on peut rechercher. Disponible sur macOS, iPhone, Android et Windows.":"An app that records meetings and what is on screen, then turns them into summarised memories you can search. Available on macOS, iPhone, Android and Windows.",
+"Capture":"Capture",
+"Micro, son de l'ordinateur et captures d'écran":"Microphone, computer audio and screenshots",
+"En direct":"Live",
+"Sous-titres et traduction pendant la réunion":"Captions and translation during the meeting",
+"Cloud":"Cloud",
+"Transcription, lecture de l'écran et résumés par IA":"AI transcription, screen reading and summaries",
+"Vie privée":"Privacy",
+"Enregistrements chiffrés, conservation limitée":"Encrypted recordings, limited retention",
+"Chiffrement":"Encryption",
+"Revue de code":"Code review",
+"Comment on a travaillé":"How we worked",
+"Des applications natives pour chaque plateforme, qui partagent le même service.":"Native apps for each platform, sharing the same service.",
+"Des petites étapes : une fonctionnalité, une revue de code, des tests, puis la mise en production.":"Small steps: one feature, a code review, tests, then release.",
+"Des tests automatiques à chaque changement, et des essais sur de vrais appareils.":"Automated tests on every change, and trials on real devices.",
+"Travailler à plusieurs sur une grande base de code.":"Working as a team on a large codebase.",
+"Intégrer l'IA dans un vrai produit, utilisé au quotidien.":"Building AI into a real product used every day.",
+"Publier un logiciel : installation, mises à jour et interface soignée en mode clair et sombre.":"Shipping software: installation, updates and a polished light and dark interface.",
 "Anthropic, Claude Academy (déc. 2026). Développer avec un agent IA de code.":"Anthropic, Claude Academy (Dec. 2026). Building software with an AI coding agent.",
 "Anthropic, Claude Academy (déc. 2026). Bien utiliser un assistant IA.":"Anthropic, Claude Academy (Dec. 2026). Using an AI assistant effectively.",
 "Vérifier le badge":"Verify the badge",
